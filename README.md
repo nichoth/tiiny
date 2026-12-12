@@ -117,6 +117,14 @@ tiiny load Qwen/Qwen3.6-35B-A3B
 
 Use `tiiny` with `pi` harness.
 
+### inkling
+
+```sh
+pi --model tiiny/thinkingmachines/Inkling-2-Mini
+```
+
+---
+
 ### Add Tiiny Models to Pi
 
 `pi` needs to know that the `tiiny` models exist. Add entries to a file,
